@@ -1,3 +1,11 @@
+## [0.4.5](https://gitlab.com/lx-industries/rmcp-server-builder/compare/v0.4.4...v0.4.5) (2026-11-30)
+
+
+### Miscellaneous Chores
+
+* **deps:** update node.js to 49f7ada ([9dfc02c](https://gitlab.com/lx-industries/rmcp-server-builder/commit/9dfc02ce96fc92638818f2e5c809cadf73be5297))
+* **deps:** update rust crate rmcp to 3.12.0 ([34da930](https://gitlab.com/lx-industries/rmcp-server-builder/commit/34da930ebee89d3f6cd2e47e9e4d045d99a2b856))
+
 ## [0.4.4](https://gitlab.com/lx-industries/rmcp-server-builder/compare/v0.4.3...v0.4.4) (2026-11-23)
 
 
