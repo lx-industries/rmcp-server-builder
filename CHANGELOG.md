@@ -1,3 +1,15 @@
+## [0.4.6](https://gitlab.com/lx-industries/rmcp-server-builder/compare/v0.4.5...v0.4.6) (2026-12-21)
+
+
+### Miscellaneous Chores
+
+* **deps:** update node.js to 4263982 ([2553886](https://gitlab.com/lx-industries/rmcp-server-builder/commit/25538868abb25ace7a9cd3c366fc5edeaa758421))
+* **deps:** update node.js to 94e2ee3 ([f9b5b28](https://gitlab.com/lx-industries/rmcp-server-builder/commit/f9b5b2896b3766ce0ed05981b72fee95dc1c4744))
+* **deps:** update node.js to v24.24.0 ([77f3a54](https://gitlab.com/lx-industries/rmcp-server-builder/commit/77f3a544268947254c4150c4e2b059ff6758e23d))
+* **deps:** update rust crate rmcp to 3.16.0 ([24dea7d](https://gitlab.com/lx-industries/rmcp-server-builder/commit/24dea7dd8c546c3b1f00d3d4f785b6bbc6f7f93f))
+* **deps:** update rust crate tokio to v1.54.2 ([6538ee1](https://gitlab.com/lx-industries/rmcp-server-builder/commit/6538ee1c7f8e12430d1e9313c1c6df5b96ec2fa9))
+* **deps:** update rust crate tokio to v1.55.0 ([306a78d](https://gitlab.com/lx-industries/rmcp-server-builder/commit/306a78d43f30b6082f098e048f179a3312581ef1))
+
 ## [0.4.5](https://gitlab.com/lx-industries/rmcp-server-builder/compare/v0.4.4...v0.4.5) (2026-11-30)
 
 
